@@ -13,6 +13,9 @@ map("n", "N", "Nzzzv", { desc = "Previous match, center and open fold" })
 map("v", "<", "<gv", { silent = true, desc = "Indent left, keep selection" })
 map("v", ">", ">gv", { silent = true, desc = "Indent right, keep selection" })
 
+map("v", "J", ":m '>+1<CR>gv=gv")
+map("v", "K", ":m '<-2<CR>gv=gv")
+
 map("n", "<C-s>", "<cmd>w<CR>", { desc = "general save file" })
 map("n", "<C-c>", "<cmd>%y+<CR>", { desc = "general copy whole file" })
 
