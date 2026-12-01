@@ -12,7 +12,9 @@ require("mason").setup({
 	},
 })
 
-require("mason-lspconfig").setup()
+require("mason-lspconfig").setup({
+	automatic_enable = { exclude = { "rust_analyzer" } }, -- Started by rustaceanvim.
+})
 require("mason-tool-installer").setup({
 	ensure_installed = {
 		"html-lsp",
